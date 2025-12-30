@@ -1,0 +1,120 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap');
+
+:root {
+  font-family: 'Roboto', sans-serif;
+  background-color: #282c34;
+  color: #ffffff;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background-color: #393e46;
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 3.5rem;
+  color: #00adb5;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.dice-area {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.player-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Oyuncu Adı Inputu */
+.name-input {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #00adb5;
+  color: #eeeeee;
+  font-family: 'Pacifico', cursive;
+  font-size: 1.5rem;
+  text-align: center;
+  width: 150px;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+.pc-label {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.5rem;
+  color: #eeeeee;
+  margin-bottom: 10px;
+}
+
+.dice-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 20px;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+}
+
+/* Zar atılırken titreme efekti */
+.rolling {
+  animation: shake 0.5s infinite;
+}
+
+@keyframes shake {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(5deg); }
+  50% { transform: rotate(0deg); }
+  75% { transform: rotate(-5deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.btn {
+  background-color: #00adb5;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 15px 50px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.btn:hover {
+  background-color: #00fff5;
+  color: #222831;
+  transform: translateY(-3px);
+}
+
+.btn:disabled {
+  background-color: #555;
+  cursor: not-allowed;
+  transform: none;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
